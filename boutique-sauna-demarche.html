@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lancer une boutique d’accessoires de sauna : questions et démarche</title>
+<style>
+:root{--bg:#ecede8;--surface:#f7f7f3;--ink:#1d2623;--muted:#56625d;--line:#cfd2c9;--cedar:#7a4b2a;--ember:#b4492a;--ok:#2f6b4f}
+@media (prefers-color-scheme:dark){:root{--bg:#161b19;--surface:#1f2623;--ink:#e8e9e3;--muted:#9aa59f;--line:#34403b;--cedar:#d19a6b;--ember:#e8794f;--ok:#7fc29f}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:48px 20px 80px}
+h1,h2,h3{font-family:Georgia,"Iowan Old Style",serif;line-height:1.2;font-weight:700}
+h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:1.6rem;margin:56px 0 8px;padding-top:24px;border-top:3px solid var(--cedar)}
+h3{font-size:1.05rem;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:1.15rem;color:var(--muted);max-width:60ch}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;color:var(--muted);margin:16px 0 0}
+.tag{display:inline-block;border:1.5px solid var(--line);background:transparent;color:var(--muted);font:inherit;font-size:.82rem;padding:1px 10px;border-radius:99px;cursor:pointer}
+.tag[data-o="moi"]{border-color:var(--ok);color:var(--ok);font-weight:600}
+.tag[data-o="ia"]{border-color:var(--ember);color:var(--ember);font-weight:600}
+.tag:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--ember);outline-offset:2px}
+ul.why{padding-left:20px;max-width:68ch}ul.why li{margin-bottom:6px}
+.q{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--cedar);padding:14px 16px;margin:12px 0;border-radius:4px}
+.q:nth-child(-n+5){border-left-color:var(--ember)}
+.q .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.q .how{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.q .how b{color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:14px 16px}
+.box ul{margin:0;padding-left:18px}.box li{margin-bottom:6px;font-size:.95rem}
+.scale{position:relative;margin:24px 0 0;padding-left:64px}
+.scale:before{content:"";position:absolute;left:26px;top:6px;bottom:6px;width:6px;border-radius:3px;background:linear-gradient(to bottom,var(--line),var(--ember))}
+.step{position:relative;margin-bottom:22px}
+.step .deg{position:absolute;left:-64px;top:0;width:52px;text-align:right;font:700 .95rem Georgia,serif;color:var(--cedar)}
+.step:before{content:"";position:absolute;left:-41px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--ember)}
+.step h3{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.step .meta{font-size:.88rem;color:var(--muted);margin:0}
+.goal{background:var(--surface);border:2px solid var(--ember);border-radius:4px;padding:14px 16px;margin-top:8px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:12px 0}
+.calc label{font-size:.85rem;color:var(--muted);display:block}
+.calc input{width:100%;font:inherit;padding:6px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+.res{font-size:1.1rem;padding:12px 16px;border-radius:4px;background:var(--surface);border:1px solid var(--line)}
+.res strong{font-family:Georgia,serif;font-size:1.5rem}
+.neg{color:var(--ember)}.pos{color:var(--ok)}
+.note{font-size:.88rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+ol.tl{list-style:none;padding:0;margin:16px 0;counter-reset:s}
+ol.tl li{counter-increment:s;display:flex;gap:12px;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line);max-width:68ch}
+ol.tl li:before{content:counter(s);font:700 1rem Georgia,serif;color:var(--cedar);min-width:1.6em}
+ol.tl .tag{cursor:default;flex:none;min-width:3.2em;text-align:center}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Une boutique en ligne d’accessoires de sauna</h1>
+<p class="lead">Mes questions, mes hypothèses et les étapes qui ont mené à cette page.</p>
+<p class="legend">Origine des questions et des étapes :
+<span><span class="tag" data-o="moi" tabindex="-1">Moi</span> je l’avais en tête</span>
+<span><span class="tag" data-o="ia" tabindex="-1">IA</span> soufflée par l’IA</span></p>
+<p class="note">Les pastilles des questions 1 à 8 sont préremplies « Moi » (vos questions, reformulées) et les questions 9 et 10 « IA ». Les pastilles des questions se changent d’un clic.</p>
+
+<h2>1. Le choix</h2>
+<ul class="why">
+<li><b>Projet :</b> un site e-commerce spécialisé dans les accessoires de sauna (seaux et louches en bois, sabliers, thermo-hygromètres, feutres de tête, repose-dos, huiles de bain de vapeur, serviettes).</li>
+<li><b>Niche étroite :</b> un visiteur qui cherche « seau de sauna » veut un conseil que les généralistes ne donnent pas, donc une chance de se différencier par l’expertise.</li>
+<li><b>Logistique simple :</b> petits objets, légers, peu fragiles, expédiables en colis standard.</li>
+<li><b>Test peu coûteux :</b> une page de test avec 5 produits suffit pour mesurer l’intérêt avant d’acheter le moindre stock.</li>
+<li><b>Risque principal :</b> des paniers moyens bas et une marge qui disparaît avec la livraison et la publicité. Cette hypothèse se vérifie en premier, car elle peut tuer le projet.</li>
+</ul>
+
+<h2>2. Les 10 questions, de la plus importante à la moins importante</h2>
+<p class="note">Les cinq premières (bordure rouge) décident de l’existence du projet. Si la demande est absente ou la marge négative, les suivantes perdent leur intérêt. Le budget, le temps et le seuil d’arrêt sont à fixer avant tout lancement.</p>
+<div id="questions"></div>
+
+<h2>3. Avancer seul</h2>
+<p class="note">Chaque réponse porte le numéro de la question. Une valeur marquée « confiance » est une supposition à vérifier, avec ce qui la ferait changer.</p>
+<div class="cols">
+<div class="box"><h3>Je peux répondre moi-même</h3><ul>
+<li><b>Q2 :</b> je mesure la demande avec Google Trends et le Planificateur de mots clés sur 10 requêtes. Critère de passage : quelques milliers de recherches mensuelles cumulées en France (seuil indicatif, confiance faible).</li>
+<li><b>Q3 :</b> je remplis un tableur de 8 concurrents. Je note combien proposent du made in France et à quel prix.</li>
+<li><b>Q4 :</b> je note 3 à 5 produits (seau et louche, sablier, feutre de tête, repose-dos, huile de bain de vapeur) sur 4 critères : volume de recherche, marge, transport, retours. Le thermo-hygromètre se fabrique rarement en France (confiance moyenne), le critère made in France peut donc écarter certains produits.</li>
+<li><b>Q5 :</b> j’utilise le simulateur ci-dessous avec les vrais prix fournisseurs. Un produit français coûte plus cher à l’achat, le prix de vente monte en conséquence. Critère : marge nette par commande supérieure à environ 15 € (confiance faible).</li>
+<li><b>Q10 :</b> je liste les démarches : statut (micro-entreprise probable), déclaration d’activité, TVA, mentions légales, conditions de vente, rétractation de 14 jours, garantie légale de conformité, RGPD et cookies, médiateur de la consommation, déclaration du chiffre d’affaires. Je vérifie les seuils sur Service-public.fr et auprès de l’URSSAF.</li>
+<li><b>Cadre :</b> je fixe mon budget, mon temps hebdomadaire et mon seuil d’arrêt.</li></ul></div>
+<div class="box"><h3>Je suppose pour le reste</h3><ul>
+<li><b>Q1 :</b> le client est un propriétaire de sauna domestique, particulier. Les spas professionnels achètent par contrat et en gros volumes, je les écarte du premier test. Confiance moyenne. Les entretiens clients la feraient changer.</li>
+<li><b>Q3 :</b> mon avantage est un produit français, écoresponsable, accompagné de conseils. La nouveauté seule se copie vite. Confiance faible : il reste à vérifier que des clients paient plus cher pour cela.</li>
+<li><b>Q6 :</b> fabrication française et écologique, stock en tout petit lot, commandé après le test. Le nombre de fabricants français est inconnu (confiance faible). Chaque mention « made in France » ou « écologique » demande un justificatif, sous peine de pratique commerciale trompeuse (confiance moyenne, à confirmer auprès de la DGCCRF).</li>
+<li><b>Q8 :</b> SAV avec réponse sous 24 à 48 heures, retours simples, remboursement rapide. Avis sur Google Avis, Trustpilot ou Avis Vérifiés (Tripadvisor sert aux hôtels et restaurants). Les premiers avis viennent de la liste d’attente et de quelques propriétaires de sauna.</li>
+<li><b>Q9 :</b> publicité sur les réseaux avec 150 à 200 € de test, plus une remise d’ouverture limitée aux inscrits de la liste d’attente, à un pourcentage que le simulateur supporte. Le rachat est crédible surtout pour les consommables (huiles, feutres). Confiance moyenne.</li>
+<li><b>Plateforme :</b> Shopify pour démarrer (essai gratuit, paiement intégré), à confirmer.</li></ul></div>
+<div class="box"><h3>Je commence par</h3><ul>
+<li>Le tableur des 8 concurrents (Q3).</li>
+<li>Les volumes de recherche de 10 mots clés (Q2).</li>
+<li>La liste de 10 personnes à interroger (Q1).</li>
+<li>Un message à 5 fabricants français : prix, minimum de commande, justificatifs made in France et écologique, certificats et fiches de sécurité, 2 échantillons (Q6, Q7).</li></ul>
+<p class="note" style="margin-top:8px"><b>Q7 :</b> la conformité relève du droit : sécurité, matières en contact avec la peau, huiles et produits chauffants. Je la vérifie avec les certificats, les échantillons et la DGCCRF ou la CCI. Mes valeurs servent ensuite à choisir parmi les produits conformes.</p>
+<p class="note">Ces actions coûtent 0 € et me disent en quelques jours si la niche existe.</p></div>
+</div>
+
+<h2>Simulateur de marge (question 5)</h2>
+<p class="note">Les valeurs de départ sont des hypothèses à remplacer par de vrais devis. Elles supposent un produit français : prix de vente 55 € et coût d’achat 24 €.</p>
+<div class="calc">
+<div><label for="pv">Prix de vente TTC (€)</label><input id="pv" type="number" value="55" min="0" step="0.5"></div>
+<div><label for="pa">Coût d’achat HT (€)</label><input id="pa" type="number" value="24" min="0" step="0.5"></div>
+<div><label for="li">Livraison payée par moi (€)</label><input id="li" type="number" value="5" min="0" step="0.5"></div>
+<div><label for="pub">Publicité par commande (€)</label><input id="pub" type="number" value="10" min="0" step="0.5"></div>
+<div><label for="ret">Taux de retours (%)</label><input id="ret" type="number" value="5" min="0" max="100" step="1"></div>
+</div>
+<div class="res" id="res" aria-live="polite"></div>
+<p class="note">Hypothèses du calcul : TVA 20 %, frais de paiement 1,5 % + 0,25 €, chaque retour coûte le prix d’achat perdu à 30 % plus la livraison aller-retour. Les frais de paiement réels varient selon le prestataire.</p>
+
+<h2>4. Les étapes pour arriver à cette page</h2>
+<p class="note">Dans l’ordre, avec l’auteur de chaque étape. Les questions 1 à 8 viennent de moi (reformulées par l’IA), les questions 9 et 10 viennent de l’IA.</p>
+<ol class="tl">
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai choisi le sujet : une boutique en ligne d’accessoires de sauna, après lecture de la consigne en quatre parties (choisir, s’interroger, avancer, montrer le chemin).</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a rédigé une première version de la page : le choix en 5 lignes, 10 questions, les réponses de la partie 3, un chemin en 7 paliers et un simulateur de marge.</span></li>
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai écrit ma propre liste de 11 questions et demandé à l’IA de les analyser : quoi garder, quoi enlever, comment les synthétiser.</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a classé mes 11 questions (supprimer, fusionner, reformuler, garder), relevé quatre défauts (questions de méthode, formulations sans critère, doublons, fausse prémisse sur la production unitaire ou en série) et ajouté trois manques : acquisition des clients, cadre légal et fiscal, budget et seuil d’arrêt.</span></li>
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai ajouté trois questions : la confiance et la livraison fiable, les accessoires à vendre en priorité, les avis clients.</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a fusionné la confiance, la livraison et les avis en une seule question pour respecter la limite de 10, sorti « budget, temps, seuil d’arrêt » de la liste pour en faire une décision personnelle, et fixé l’ordre final des 10 questions. Les questions 9 (premiers clients) et 10 (obligations légales) viennent d’elle.</span></li>
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai demandé un Claude Doc avec la liste finale des 10 questions, puis le remplacement des questions dans le fichier HTML.</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a créé le Doc, puis mis à jour le fichier HTML : 10 questions finales avec leurs sources, renvois corrigés dans la partie 3, page de test qui compte les clics par produit et affiche les éléments de confiance.</span></li>
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai répondu moi-même aux 10 questions de la partie 3 et demandé une correction.</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a corrigé mes réponses : intentions à remplacer par une action, une source et un critère (Q2, Q5, Q7, Q10), contradiction entre Q3 (nouveauté) et Q4 (produits déjà populaires), confusion entre valeurs et conformité légale (Q6, Q7), Tripadvisor inadapté à une boutique en ligne (Q8), promotion d’ouverture à limiter (Q9).</span></li>
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai demandé d’intégrer ces corrections dans le fichier HTML.</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a relu le fichier et relevé deux problèmes : un seuil de marge à 20 € dans un cadre alors que le reste dit 15 €, et un simulateur qui affiche environ 4,89 € de marge avec ses valeurs de départ, donc sous le seuil.</span></li>
+<li><span class="tag" data-o="moi">Moi</span><span>J’ai constaté que la partie 4 ne décrivait pas mon travail et demandé de la remplacer par les étapes réellement faites, par moi et par l’IA.</span></li>
+<li><span class="tag" data-o="ia">IA</span><span>L’IA a remplacé la partie 4 par cette liste.</span></li>
+</ol>
+
+
+</main>
+
+<script>
+var ORIGIN = {q1:"moi",q2:"moi",q3:"moi",q4:"moi",q5:"moi",q6:"moi",q7:"moi",q8:"moi"};
+function tag(id){
+  var b=document.createElement('button');b.className='tag';b.type='button';
+  function paint(){var o=ORIGIN[id]||'ia';b.dataset.o=o;b.textContent=o==='moi'?'Moi':'IA';b.setAttribute('aria-label','Origine : '+b.textContent+'. Cliquer pour changer.');}
+  b.onclick=function(){ORIGIN[id]=(ORIGIN[id]==='moi')?'ia':'moi';document.querySelectorAll('[data-id="'+id+'"]').forEach(function(x){x.dataset.o=ORIGIN[id];x.textContent=ORIGIN[id]==='moi'?'Moi':'IA';});};
+  b.dataset.id=id;paint();return b;
+}
+
+var Q=[
+["Qui est le client précis et quelles attentes ne sont pas satisfaites aujourd’hui ?","Propriétaires de sauna domestique, gérants de spa ou de club, acheteurs de cadeaux : chaque profil achète différemment.","Entretiens de 15 minutes avec 8 à 10 personnes trouvées sur les forums et groupes Facebook de sauna, chez les vendeurs de saunas locaux, auprès de gérants de spa. Lire aussi les avis négatifs des concurrents."],
+["La demande est-elle réelle et mesurable ?","Un marché de niche peut exister en discussion et rester invisible en volume d’achat.","Google Trends, Planificateur de mots clés Google Ads, suggestions Amazon pour 10 requêtes (« seau sauna », « thermomètre sauna », etc.)."],
+["Quel avantage clair ai-je face aux concurrents existants ?","Prix, gamme, qualité des fiches produits, conseils, avis : trouver ce que l’offre actuelle ne couvre pas.","Tableur de 8 concurrents (sites spécialisés, Amazon, marketplaces, vendeurs de saunas), croisé avec les attentes recueillies à la question 1."],
+["Quels accessoires vendre en priorité ?","Choisir 3 à 5 produits pour le test, pas tout le catalogue.","Noter chaque produit candidat sur 4 critères : volume de recherche, marge nette, légèreté et robustesse au transport, risque de retour. Valider avec les entretiens clients."],
+["L’économie tient-elle : marge, livraison, retours, SAV ?","Un panier à 45 € supporte mal 10 € de publicité et 5 € de livraison.","Simulateur ci-dessous, alimenté par les devis fournisseurs et les prix constatés chez les concurrents."],
+["Quel fournisseur, à quelles conditions, et avec quel modèle : stock, dropshipping ou fabrication ?","Quantité minimale, délai, essence de bois, finition, livraison directe au client possible. La fabrication change tout le projet : à écarter sauf choix assumé.","Contacter 5 fabricants (français d’abord, puis Europe si aucun ne convient), demander tarifs, minimum de commande, justificatifs made in France et écologique, 2 échantillons. Salons professionnels du bien-être. Décision après les questions 5 et 6."],
+["Les produits sont-ils sûrs, conformes et de qualité fiable ?","Un produit non conforme bloque tout, même avec un site rassurant. Vérifier surtout les huiles et produits chauffants ou en contact avec la peau.","Demander aux fournisseurs marquage CE, fiches de sécurité et certificats. Vérifier la réglementation sur la DGCCRF et auprès de la CCI. Tester les échantillons."],
+["Mon site inspire-t-il confiance à un inconnu, et ma livraison est-elle fiable ? Comment obtenir et gérer les avis ?","Un site neuf n’a ni historique ni avis. Preuves de confiance : mentions légales, conditions de retour claires, paiement sécurisé, contact réel, délais tenus. Avis : plateforme tierce (Avis Vérifiés, Trustpilot ou Google), jamais de faux avis.","Tester la page avec 5 inconnus (« achèteriez-vous ici ? »). Choisir un transporteur avec suivi. Collecter les premiers avis auprès de la liste d’attente et de quelques propriétaires de sauna. Texte légal exact sur le site de la DGCCRF."],
+["Comment obtenir les premiers clients à un coût supportable ?","SEO par des guides utiles, partenariats avec des vendeurs de saunas, réseaux visuels, petite campagne payante de test.","Tester 150 à 200 € de publicité sur 2 audiences, publier 3 guides (« comment choisir un thermomètre de sauna »), contacter 5 installateurs de sauna."],
+["Quelles obligations légales et fiscales ?","Statut, TVA, mentions légales, CGV, rétractation de 14 jours, RGPD.","Service-public.fr, URSSAF, CCI de ma région, un expert-comptable pour une heure de consultation."]
+];
+var qh=document.getElementById('questions');
+Q.forEach(function(q,i){
+  var d=document.createElement('div');d.className='q';
+  d.innerHTML='<div class="top"><h3>'+(i+1)+'. '+q[0]+'</h3></div><p class="how">'+q[1]+'</p><p class="how"><b>À qui demander ou comment trouver :</b> '+q[2]+'</p>';
+  d.querySelector('.top').appendChild(tag('q'+(i+1)));
+  qh.appendChild(d);
+});
+
+
+function f(n){return n.toFixed(2).replace('.',',')+' €';}
+function calc(){
+  var v=function(id){return parseFloat(document.getElementById(id).value)||0;};
+  var ttc=v('pv'),ht=ttc/1.2,achat=v('pa'),liv=v('li'),pub=v('pub'),ret=v('ret')/100;
+  var pay=ttc*0.015+0.25,retCost=ret*(achat*0.3+liv*2);
+  var net=ht-achat-liv-pub-pay-retCost;
+  var cls=net>=15?'pos':(net>0?'':'neg');
+  var verdict=net>=15?'Marge confortable pour un test.':(net>0?'Marge faible : relever le prix, le panier moyen ou baisser le coût d’acquisition.':'Chaque vente fait perdre de l’argent : le modèle ne tient pas à ces valeurs.');
+  document.getElementById('res').innerHTML='Prix HT : '+f(ht)+' &nbsp; Marge nette par commande : <strong class="'+cls+'">'+f(net)+'</strong> ('+(ht?Math.round(net/ht*100):0)+' % du HT)<br>'+verdict;
+}
+document.querySelectorAll('.calc input').forEach(function(i){i.addEventListener('input',calc);});
+calc();
+</script>
+</body>
+</html>
